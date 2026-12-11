@@ -5,7 +5,7 @@
 </p>
 
 <h3 align="center">
-Data Analytics • Data Science • ML Engineering • BI Developer
+Data Analytics • Data Science • BI Developer
 </h3>
 
 <p align="center">
@@ -19,8 +19,7 @@ to reproducible ML pipelines and production-ready MLOps workflows.
 
 - **Data Analytics** — SQL, MS Excel, Power BI, EDA
 - **BI Developer** - PowerBI, SQL, MS Excel, Python
-- **Data Science** — Machine Learning, NLP, Deep Learning, AWS
-- **ML Engineering** - Machine Learning, Docker, Flask, Deep Learning, NLP, Vercel
+- **Data Science** — Machine Learning, NLP, Deep Learning, AWS , Docker, Flask, Deep Learning, NLP, Vercel
 
 
 
