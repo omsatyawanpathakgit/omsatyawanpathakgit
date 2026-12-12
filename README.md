@@ -59,14 +59,14 @@ to reproducible ML pipelines and production-ready MLOps workflows.
 
 
 ## Deployed Projects:
-# 1) Amazon Prime Video Movie Recommender System: https://amazontitlerecommendationproject.vercel.app/
-# 2) Swiggy Food Delivery Time Prediction and Order Classification: https://swiggyfooddeliveryprediction.vercel.app/
-# 3) Customer Churn Prediction System: https://customerchurnprediction-liart.vercel.app/
-# 4) Bollywood Retro Songs Recommendation System: https://bollywoodretrosongsrecommendation.vercel.app/
-# 5) Poetry lines Autocompletion (using LSTM): https://nextwordprediction-navy.vercel.app/
-# 6) Customer Segment Prediction: https://customersegmentationprediction.vercel.app/
-# 7) Ecommerce Sales Prediction: https://ecommerce-sales-prediction.vercel.app/
-# 8) Book Recommender System: https://ml-book-recommender-system-ljda.vercel.app/
+### 1) Amazon Prime Video Movie Recommender System: https://amazontitlerecommendationproject.vercel.app/
+### 2) Swiggy Food Delivery Time Prediction and Order Classification: https://swiggyfooddeliveryprediction.vercel.app/
+### 3) Customer Churn Prediction System: https://customerchurnprediction-liart.vercel.app/
+### 4) Bollywood Retro Songs Recommendation System: https://bollywoodretrosongsrecommendation.vercel.app/
+### 5) Poetry lines Autocompletion (using LSTM): https://nextwordprediction-navy.vercel.app/
+### 6) Customer Segment Prediction: https://customersegmentationprediction.vercel.app/
+### 7) Ecommerce Sales Prediction: https://ecommerce-sales-prediction.vercel.app/
+### 8) Book Recommender System: https://ml-book-recommender-system-ljda.vercel.app/
 
 
 
