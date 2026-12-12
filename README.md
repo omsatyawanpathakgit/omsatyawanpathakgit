@@ -59,21 +59,21 @@ to reproducible ML pipelines and production-ready MLOps workflows.
 
 
 ## Deployed Projects:
-### 1) Amazon Prime Video Movie Recommender System: https://amazontitlerecommendationproject.vercel.app/
-### 2) Swiggy Food Delivery Time Prediction and Order Classification: https://swiggyfooddeliveryprediction.vercel.app/
-### 3) Customer Churn Prediction System: https://customerchurnprediction-liart.vercel.app/
-### 4) Bollywood Retro Songs Recommendation System: https://bollywoodretrosongsrecommendation.vercel.app/
-### 5) Poetry lines Autocompletion (using LSTM): https://nextwordprediction-navy.vercel.app/
-### 6) Customer Segment Prediction: https://customersegmentationprediction.vercel.app/
-### 7) Ecommerce Sales Prediction: https://ecommerce-sales-prediction.vercel.app/
-### 8) Book Recommender System: https://ml-book-recommender-system-ljda.vercel.app/
+##### 1) Amazon Prime Video Movie Recommender System: https://amazontitlerecommendationproject.vercel.app/
+##### 2) Swiggy Food Delivery Time Prediction and Order Classification: https://swiggyfooddeliveryprediction.vercel.app/
+##### 3) Customer Churn Prediction System: https://customerchurnprediction-liart.vercel.app/
+##### 4) Bollywood Retro Songs Recommendation System: https://bollywoodretrosongsrecommendation.vercel.app/
+##### 5) Poetry lines Autocompletion (using LSTM): https://nextwordprediction-navy.vercel.app/
+##### 6) Customer Segment Prediction: https://customersegmentationprediction.vercel.app/
+##### 7) Ecommerce Sales Prediction: https://ecommerce-sales-prediction.vercel.app/
+##### 8) Book Recommender System: https://ml-book-recommender-system-ljda.vercel.app/
 
 
 
 
 ## Featured Projects:
 
-### Swiggy Food Delivery Time Prediction
+##### Swiggy Food Delivery Time Prediction
 
 End-to-end machine learning and MLOps project for predicting food delivery time.
 
@@ -84,7 +84,7 @@ Python • Scikit-learn • Docker • Flask • Vercel
 [View Deployed Website](https://swiggyfooddeliveryprediction.vercel.app/)
 
 
-### Customer Churn Prediction System
+##### Customer Churn Prediction System
 
 Machine-learning-based model that predicts whether customers will withdraw from using a company's services.
 
@@ -95,7 +95,7 @@ Python • Pandas • Scikit-learn • Flask • Vercel
 [View Deployed Website](https://customerchurnprediction-liart.vercel.app/)
 
 
-### All Data Analytics and BI Developer Projects:
+##### All Data Analytics and BI Developer Projects:
 
 Interactive data analysis and business intelligence projects.
 
