@@ -5,7 +5,7 @@
 </p>
 
 <h3 align="center">
-Data Analytics • Data Science • Data Engineer
+Data Analytics • Data Science • Business Analytics
 </h3>
 
 <p align="center">
@@ -18,7 +18,7 @@ to reproducible ML pipelines and production-ready MLOps workflows.
 ## Professional Focus:
 
 - **Data Analytics** — SQL, MS Excel, Power BI, EDA
-- **Data Engineer** - Apache Spark, Databricks, SQL
+- **Business Analytics** - Preparing required documentations (BRD, FRD, SRS), EDA
 - **Data Science** — Machine Learning, NLP, Deep Learning, AWS , Vercel
 
 
@@ -54,7 +54,7 @@ to reproducible ML pipelines and production-ready MLOps workflows.
 |---|---|
 | Data Analytics | SQL, MS Excel, Power BI, EDA |
 | Data Science | Python, Pandas, NumPy, Scikit-learn , Deep Learning |
-| Data Engineering| Apache Spark, Databricks, SQL|
+| Business Analytics | Preparing required documentations (BRD, FRD, SRS), EDA |
 
 
 
